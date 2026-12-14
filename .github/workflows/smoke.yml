@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: write
+
 jobs:
   smoke:
     runs-on: ubuntu-latest
@@ -29,6 +32,7 @@ jobs:
           api-level: 34
           arch: x86_64
           target: google_apis
+          profile: pixel_6
           disable-animations: true
           script: ./scripts/smoke.sh
       - uses: actions/upload-artifact@v4
@@ -36,3 +40,11 @@ jobs:
         with:
           name: smoke-screenshots
           path: smoke/
+      - name: Publish screenshots to the smoke-results branch
+        if: always()
+        run: |
+          cd smoke
+          git init -q -b smoke-results
+          git add -A
+          git -c user.name=ci -c user.email=ci@localhost commit -qm "Smoke results for ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" smoke-results
