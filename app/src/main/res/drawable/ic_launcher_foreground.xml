@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A glowing paper lantern on a short line. Canvas is 108dp; safe zone is the middle 66dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- glow -->
+    <path android:fillColor="#33FFC861"
+        android:pathData="M54,22 a32,32 0 1,0 0.1,0 z" />
+    <!-- line -->
+    <path android:strokeColor="#FFC861" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M24,84 L40,84 L40,74" />
+    <path android:strokeColor="#FFC861" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M68,74 L68,84 L84,84" />
+    <!-- hanger -->
+    <path android:strokeColor="#E8D9B0" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M54,26 L54,33" />
+    <!-- cap -->
+    <path android:fillColor="#7A3B12" android:pathData="M45,33 h18 a2,2 0 0 1 2,2 v3 h-22 v-3 a2,2 0 0 1 2,-2 z" />
+    <!-- body -->
+    <path android:fillColor="#FFB238"
+        android:pathData="M42,38 h24 c8,6 8,26 0,32 h-24 c-8,-6 -8,-26 0,-32 z" />
+    <!-- ribs -->
+    <path android:strokeColor="#E08A1E" android:strokeWidth="1.5"
+        android:pathData="M54,38 L54,70 M47,39 C44,47 44,61 47,69 M61,39 C64,47 64,61 61,69" />
+    <!-- inner light -->
+    <path android:fillColor="#FFF1C4" android:pathData="M54,46 a6,8 0 1,0 0.1,0 z" />
+    <!-- base -->
+    <path android:fillColor="#7A3B12" android:pathData="M45,70 h18 v3 a2,2 0 0 1 -2,2 h-14 a2,2 0 0 1 -2,-2 z" />
+</vector>

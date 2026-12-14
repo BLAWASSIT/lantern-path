@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night_top">#0B1026</color>
+    <color name="night_bottom">#1C2350</color>
+    <color name="gold">#FFC861</color>
+    <color name="gold_dark">#E09A2B</color>
+    <color name="text">#F3EEDD</color>
+    <color name="text_dim">#9AA3C7</color>
+    <color name="button">#26305E</color>
+    <color name="ic_launcher_background">#141A3A</color>
+</resources>
